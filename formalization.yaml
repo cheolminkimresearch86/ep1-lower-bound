@@ -1,0 +1,102 @@
+# Release candidate. Repository license: Apache-2.0; existing third-party terms retained.
+# See RIGHTS.md for the additional existing CC BY 4.0 permission for author-owned descriptions.
+version: v0.4
+project:
+  name: A quantitative lower bound for the full Carneiro–Milinovich–Ramos EP1 problem
+  description: Every member h of the full EP1 class satisfies C(h) ≥ (13200964896831/10¹³)h(0), including
+    h(0) = 0. The positive-denominator ratio set is nonempty, bounded below, and has infimum at least
+    1.3200964896831.
+  authors:
+  - Cheolmin Kim
+  license: Apache-2.0
+  responsible_maintainers:
+  - Cheolmin Kim
+classification:
+  arxiv:
+  - math.CA
+  - math.NT
+  msc2020:
+  - 42A38
+  - 11M26
+sources:
+- title: Selected Pair Energy and Simple Critical-Line Zeros of Finite Linear Combinations of Dirichlet
+    L-Functions
+  authors:
+  - Cheolmin Kim
+  type: manuscript
+  relationship: formalizes
+  location: Appendix A, including the full-class extension in A.2.
+- title: Fourier optimization and Montgomery’s pair correlation conjecture
+  authors:
+  - Emanuel Carneiro
+  - Micah B. Milinovich
+  - Antonio Pedro Ramos
+  id: doi:10.1090/mcom/3990
+  type: article
+  relationship: background
+  location: EP1, Lemma 14 and Proposition 15.
+related_formalizations: []
+status:
+  scope: The original frozen source was replayed from zero project objects. Local independent Challenge,
+    Comparator, Lean, NanoDa and con-ron accepted the original 6 contracts. The run compiled 82 Lean source modules, including Challenge and con-ron accepted 55,983 declarations of the same solution export. The count
+    includes dependencies. The full 533-module native Lean rebuild is separate. No external operator
+    reproduction, human referee report or Palomar registration has been recorded.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+automation:
+  methods:
+  - method: agent
+    models:
+    - GPT
+    - Claude
+    - Gemini
+    framework: Lean 4, Mathlib, Python; OpenAI Codex
+    tool_setup: The human author directed the project and selected its scope. GPT, Claude and Gemini
+      assisted mathematical work and critical review across the project; Codex assisted Lean formalization,
+      numerical certification, verification and manuscript preparation. Per-lemma model attribution,
+      exact versions for all sessions, token counts and total expenditure were not recorded. No independent human verification of every proof step is claimed.
+  spend_usd: not tracked
+fidelity:
+  divergences: For a continuous, even, nonnegative, integrable real h on the real line, set ĥ(u)
+    = ∫ h(x)exp(−2πixu)dx and require ĥ(u) ≤ 0 for |u| ≥ 1. Write C(h) = ĥ(0) + ∫_[−1,1] |u|ĥ(u)du.
+    C₁ is the infimum of C(h)/h(0) among those h with h(0) > 0. A positive periodic dual measure,
+    its positive inverse Fourier transform, exact finite sign certificates and passage to the full
+    class give the quantitative lower bound. The general dual method and the EP1 formulation have
+    predecessors. Historical priority remains open.
+review:
+  status: self-assessed
+  reviewers: []
+  notes: Historical frozen-source local machine checks only. The author directed the research and
+    reviewed the conceptual structure, assumptions, conclusions and reported verification results;
+    no independent human proof-step audit or priority certification is claimed.
+alignment:
+  statements:
+  - source: The homogeneous lower inequality also holds at h(0)=0.
+    lean: EP1.homogeneous_lower
+    module: Solution
+    status: adapted
+  - source: The attainable ratios form a nonempty, lower-bounded set with the claimed infimum bound.
+    lean: EP1.normalized_lower
+    module: Solution
+    status: adapted
+  - source: Real part of the Fourier integral with exp(−2πixu).
+    lean: EP1.transform_spec
+    module: Solution
+    status: adapted
+  - source: Value at zero of the transform plus its weighted closed-band integral.
+    lean: EP1.cost_spec
+    module: Solution
+    status: adapted
+  - source: The precise admissibility conditions in the displayed statement.
+    lean: EP1.admissible_spec
+    module: Solution
+    status: adapted
+  - source: Membership of the ratio set is equivalent to an admissible witness with strictly positive
+      h(0).
+    lean: EP1.ratios_spec
+    module: Solution
+    status: adapted

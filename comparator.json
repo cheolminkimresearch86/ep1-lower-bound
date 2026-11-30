@@ -1,0 +1,18 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "EP1.homogeneous_lower",
+    "EP1.normalized_lower",
+    "EP1.transform_spec",
+    "EP1.cost_spec",
+    "EP1.admissible_spec",
+    "EP1.ratios_spec"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

@@ -1,0 +1,101 @@
+name = "EP1Proof"
+version = "0.1.0"
+defaultTargets = ["Challenge", "Solution"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "EP1Proof"
+roots = [
+  "W10BandInterpolation",
+  "W10BandLattice",
+  "W10BandMeasure",
+  "W10CMREnd",
+  "W10CellSupport",
+  "W10CertifiedGrid20",
+  "W10DualActualModes",
+  "W10DualBandCost",
+  "W10DualCellCoeff",
+  "W10DualCellDefs",
+  "W10DualCellUnfold",
+  "W10DualCells",
+  "W10DualFixedPoint",
+  "W10DualFullCos",
+  "W10DualGridPeriod",
+  "W10DualModes",
+  "W10DualPeriodization",
+  "W10DualPointwise",
+  "W10DualRealBounds",
+  "W10DualRealPairing",
+  "W10DualReducedAngle",
+  "W10DualRoundedIteration",
+  "W10DualScaledPairing",
+  "W10DualShiftedTent",
+  "W10DualStoredCos",
+  "W10DualTable20",
+  "W10DualTable24",
+  "W10DualTentTransform",
+  "W10DualVertex",
+  "W10DualVertexBase",
+  "W10DualWholePairing",
+  "W10EPApprox",
+  "W10EPBandCost",
+  "W10EPDensity",
+  "W10EPFirstStage",
+  "W10EPFourCore",
+  "W10EPInfimum",
+  "W10EPKernels",
+  "W10EPRaw",
+  "W10EPSecondCost",
+  "W10EPZero",
+  "W10Grid20All",
+  "W10GridDFT",
+  "W10GridOrder",
+  "W10GridSchwartz",
+  "W10GridSinc",
+  "W10GridSound",
+  "W10HostileBand",
+  "W10RGrid20Centers",
+  "W10RGrid20Margins",
+  "W10RGrid20Trees",
+  "W10RGrid24Centers",
+  "W10RGridReflection",
+  "W10RMargin20Chunk001",
+  "W10RMargin20Chunk009",
+  "W10RMargin20Chunk017",
+  "W10RMargin20Chunk025",
+  "W10RMargin20Chunk033",
+  "W10RMargin20Chunk041",
+  "W10RMargin20Chunk049",
+  "W10RMargin20Chunk057",
+  "W10RMargin20Chunk065",
+  "W10RMargin20Chunk073",
+  "W10RMargin20Chunk081",
+  "W10RMargin20Chunk089",
+  "W10RMargin20Chunk097",
+  "W10RMargin20Chunk105",
+  "W10RMargin20Chunk113",
+  "W10RMargin20Chunk121",
+  "W10RMargin20Chunk129",
+  "W10RMargin20Chunk137",
+  "W10RMargin20Chunk145",
+  "W10RMargin20Chunk153",
+  "W10RMargin20Chunk161",
+  "W10RMargin20Chunk169",
+  "W10RMargin20Chunk177",
+  "W10RMargin20Chunk185",
+  "W10RMargin20Chunk193",
+  "W10VertexCellSupport",
+  "W8Dual"
+]
+
+[[lean_lib]]
+name = "Challenge"
+roots = ["Challenge"]
+
+[[lean_lib]]
+name = "Solution"
+roots = ["Solution"]
